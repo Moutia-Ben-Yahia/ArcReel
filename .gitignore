@@ -18,7 +18,6 @@ env/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -45,9 +44,6 @@ projects/.arcreel.db
 projects/.*.db.bak
 
 # Environment
-.env
-.env.local
-.env.*
 !.env.example
 CLAUDE.local.md
 
@@ -96,3 +92,5 @@ deploy/production/projects/
 deploy/production/vertex_keys/
 deploy/production/claude_data/
 deploy/production/pgdata/
+config.bat
+node_modules

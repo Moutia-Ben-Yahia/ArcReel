@@ -8,11 +8,11 @@
     "node": ">=20.19.0"
   },
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "build": "pnpm typecheck && vite build",
+    "build": "node init && pnpm typecheck && vite build",
     "check": "pnpm typecheck && pnpm lint && vitest run",
     "preview": "vite preview",
     "test": "vitest run",
